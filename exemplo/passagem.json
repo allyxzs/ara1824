@@ -1,0 +1,35 @@
+{
+  "boat_speed_kn": 6.0,
+  "crew": 3,
+  "max_wind_kn": 25,
+  "legs": [
+    {
+      "name": "Baía → Ponta",
+      "distance_nm": 18,
+      "course_deg": 40,
+      "wind_from_deg": 20,
+      "wind_kn": 14
+    },
+    {
+      "name": "Ponta → Ilha",
+      "distance_nm": 42,
+      "course_deg": 95,
+      "wind_from_deg": 10,
+      "wind_kn": 18
+    },
+    {
+      "name": "Ilha → Farol",
+      "distance_nm": 36,
+      "course_deg": 160,
+      "wind_from_deg": 15,
+      "wind_kn": 22
+    },
+    {
+      "name": "Farol → Porto",
+      "distance_nm": 24,
+      "course_deg": 230,
+      "wind_from_deg": 200,
+      "wind_kn": 8
+    }
+  ]
+}
